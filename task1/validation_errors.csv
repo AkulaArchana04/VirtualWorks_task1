@@ -1,0 +1,4 @@
+row_index,error
+4,"1 validation error for DataRecord
+email
+  value is not a valid email address: The part after the @-sign is not valid. It should have a period. [type=value_error, input_value='frank@example', input_type=str]"

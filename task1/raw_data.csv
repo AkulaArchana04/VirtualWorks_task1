@@ -1,0 +1,12 @@
+id,name,email,join_date,salary
+1,Alice Smith,alice@example.com,2023-01-01,50000
+2, Bob Jones ,BOB@EXAMPLE.COM,02/01/2023,60000
+3,Charlie Brown,charlie@brown.com,2023.03.01,75000
+3,Charlie Brown,charlie@brown.com,2023.03.01,75000
+5,Eve ,eve@example.net,"March 5, 2023",NaN
+6,Frank,frank@example,2023-06-01,80000
+7,Grace,grace@example.com,07-01-2023, 90000 
+8,Heidi,heidi.missing,2023/08/01,100000
+9,,none@example.com,2023-09-01,110000
+10,Ivan,ivan@example.com,2023-10-01,N/A
+1,Alice Smith,alice@example.com,2023-01-01,50000
